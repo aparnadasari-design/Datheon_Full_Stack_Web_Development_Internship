@@ -1,16 +1,11 @@
-# Developer Portfolio
+# Datheon Full Stack Web Development Internship
 
-Responsive portfolio built with HTML5, CSS3 and JavaScript (ES6+).
+Submitted by: Aparna Dasari
 
-## Features
-- Mobile-first layout using Flexbox and CSS Grid
-- Dark/light theme toggle
-- Smooth scrolling navigation
-- Mobile hamburger menu
-- Project detail popups
+## Tasks
+| Task | Description | Folder | Live Demo |
+|------|-------------|--------|-----------|
+| 1 | Responsive developer portfolio with dark/light theme | [Task1-Portfolio](Task1-Portfolio) | https://aparnadasari-design.github.io/My-portfolio/ |
 
-## Run
-Open `index.html` in a browser.
-
-## Live Demo
-https://aparnadasari-design.github.io/My-portfolio/
+## Tech Stack
+HTML5, CSS3, JavaScript (ES6+), GitHub Pages
