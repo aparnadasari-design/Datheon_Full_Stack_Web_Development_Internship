@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Developer portfolio of Aparna Dasari">
+  <title>Aparna Dasari | Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a href="#home" class="logo">Aparna<span>.</span></a>
+      <button id="menu-btn" class="icon-btn menu-btn" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="theme-btn" class="icon-btn" aria-label="Toggle dark or light theme">&#9680;</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero container">
+      <p class="accent">Hello, I'm</p>
+      <h1>Aparna Dasari</h1>
+      <p class="tagline">BCA student building web apps and REST APIs.</p>
+      <div class="actions">
+        <a href="#projects" class="btn">View Projects</a>
+        <a href="#contact" class="btn outline">Contact Me</a>
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <h2>About Me</h2>
+      <p>I am a BCA student interested in web and backend development. I have built a women safety web application with Node.js and MongoDB, and a library REST API with Spring Boot.</p>
+    </section>
+
+    <section id="skills" class="section container">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Node.js</li><li>Express</li>
+        <li>MongoDB</li><li>Java</li><li>Spring Boot</li><li>JDBC</li><li>Git &amp; GitHub</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="section container">
+      <h2>Featured Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>SheShield</h3>
+          <p>Women Safety and Protection System.</p>
+          <button class="btn outline" data-modal="modal-safety">Details</button>
+        </article>
+        <article class="card">
+          <h3>Library Book Inventory API</h3>
+          <p>REST API to manage, issue and return books.</p>
+          <button class="btn outline" data-modal="modal-library">Details</button>
+        </article>
+      </div>
+
+      <dialog id="modal-safety">
+        <h3>SheShield</h3>
+        <p>Final-year BCA project with emergency contacts, a safety timer that triggers an automatic message to contacts, and an admin login.</p>
+        <p><strong>Tech:</strong> HTML, CSS, JavaScript, Node.js, Express, MongoDB</p>
+        <button class="btn close">Close</button>
+      </dialog>
+
+      <dialog id="modal-library">
+        <h3>Library Book Inventory API</h3>
+        <p>Add and list books, and issue or return copies with live availability counts. Data is stored in memory.</p>
+        <p><strong>Tech:</strong> Java, Spring Boot, REST</p>
+        <p><a href="https://github.com/aparnadasari-design/Library-Book-Inventory" target="_blank" rel="noopener">View code on GitHub</a></p>
+        <button class="btn close">Close</button>
+      </dialog>
+    </section>
+
+    <section id="resume" class="section container">
+      <h2>Resume</h2>
+      <div class="card">
+        <h3>Bachelor of Computer Applications (BCA)</h3>
+        <p>Hirachand Nemchand College of Commerce, Solapur University &middot; CGPA 8.91/10</p>
+      </div>
+      <p><a class="btn" href="resume.pdf" download>Download Resume</a></p>
+    </section>
+
+    <section id="contact" class="section container">
+      <h2>Contact</h2>
+      <p>Open to internships and entry-level opportunities.</p>
+      <div class="actions">
+        <a class="btn" href="mailto:aparnadasari2005@gmail.com">Email Me</a>
+        <a class="btn outline" href="https://github.com/aparnadasari-design" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn outline" href="https://www.linkedin.com/in/aparnadasari" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 Aparna Dasari</footer>
+  <script src="script.js"></script>
+</body>
+</html>
