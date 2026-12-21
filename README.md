@@ -10,6 +10,7 @@ This repository contains my completed tasks for the Datheon Full Stack Web Devel
 |------|-------------|--------|-----------|
 | 1 | Responsive developer portfolio with dark/light theme | [Task1-Portfolio](Task1-Portfolio) | [View site](https://aparnadasari-design.github.io/My-portfolio/) |
 | 2 | Dynamic task manager with CRUD, categories, filters and localStorage | [Task2-Task-Manager](Task2-Task-Manager) | Run locally: open `index.html` |
+| 4 | E-commerce product catalog with filters and shopping cart | [Task4-Shopping-Cart](Task4-Shopping-Cart) | Run locally: open `index.html` |
 
 ## Task 1: Developer Portfolio
 
@@ -31,6 +32,17 @@ To run it locally, open `Task1-Portfolio/index.html` in a browser.
 
 To run it locally, open `Task2-Task-Manager/index.html` in a browser.
 
+## Task 4: E-commerce Product Catalog and Shopping Cart
+
+- Products fetched from FakeStoreAPI with ratings, prices and a "Top Rated" badge
+- Category filters (Electronics, Jewelry, Clothing) and product search
+- Slide-out cart drawer with item count badge on the navbar
+- Add, remove and change quantity, with subtotal, tax and shipping calculation
+- Cart saved in localStorage
+- Simulated checkout with an order confirmation popup
+
+To run it locally, open `Task4-Shopping-Cart/index.html` in a browser (internet connection needed).
+
 ## Tech Stack
 
-HTML5, CSS3, JavaScript (ES6+), localStorage, GitHub Pages
+HTML5, CSS3, JavaScript (ES6+), Fetch API, localStorage, GitHub Pages
